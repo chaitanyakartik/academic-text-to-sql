@@ -1,0 +1,11 @@
+id,name,age,city,department,salary
+1,Alice,25,Bangalore,Engineering,85000
+2,Bob,32,Mumbai,Marketing,72000
+3,Carol,28,Bangalore,Engineering,90000
+4,David,45,Delhi,Management,120000
+5,Eve,30,Mumbai,Engineering,88000
+6,Frank,38,Bangalore,HR,65000
+7,Grace,27,Chennai,Engineering,82000
+8,Henry,50,Delhi,Management,135000
+9,Iris,29,Bangalore,Marketing,70000
+10,Jack,35,Chennai,HR,68000
